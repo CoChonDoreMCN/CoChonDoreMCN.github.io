@@ -57,6 +57,16 @@ footer{text-align:center;padding:0 0 48px;font-size:.9rem;opacity:.75}
  .perk{grid-template-columns:56px 1fr;gap:14px}section{padding:56px 0}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+
+.hosts{background:#fff;border-top:2px solid var(--blush)}
+.hostgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.host{border:2px solid var(--blush);border-radius:24px;padding:22px 18px;text-align:center;background:var(--cream)}
+.host .avatar{width:64px;height:64px;border-radius:50%;background:var(--gold);color:var(--ink);font-weight:800;font-size:1.7rem;display:flex;align-items:center;justify-content:center;margin:0 auto 12px}
+.host h3{font-size:1.15rem;color:var(--plum)}
+.host .city{font-weight:600;font-size:.95rem}
+.host .lang{font-size:.88rem;color:var(--gold-d);font-weight:600}
+.host .spec{font-size:.9rem;opacity:.85;margin-top:6px}
+@media(max-width:760px){.hostgrid{grid-template-columns:1fr 1fr}}
 </style>
 <script type="application/ld+json">
 {
@@ -178,6 +188,35 @@ footer{text-align:center;padding:0 0 48px;font-size:.9rem;opacity:.75}
  </div>
 </section>
 
+
+<section class="hosts" id="hosts">
+ <div class="wrap">
+  <h2>Meet our live sales hosts</h2>
+  <p class="sub">Real hosts on the CochonDore MCN sales team, selling live every week across TikTok, Amazon and Instagram. English and Spanish shows daily, $20 to $60 per hour plus commission, training provided.</p>
+  <div class="hostgrid">
+    <div class="host"><div class="avatar">V</div><h3>Valeria</h3><p class="city">Los Angeles</p><p class="lang">English · Spanish</p><p class="spec">Beauty and skincare live selling, 2 yrs retail</p></div>
+    <div class="host"><div class="avatar">M</div><h3>Mei</h3><p class="city">Arcadia</p><p class="lang">English · Mandarin</p><p class="spec">Fashion hauls and try on hosting</p></div>
+    <div class="host"><div class="avatar">D</div><h3>Daniela</h3><p class="city">Pomona</p><p class="lang">English · Spanish</p><p class="spec">Home goods demos, high energy closer</p></div>
+    <div class="host"><div class="avatar">Y</div><h3>Yuna</h3><p class="city">Irvine</p><p class="lang">English · Korean</p><p class="spec">K beauty routines and product reviews</p></div>
+    <div class="host"><div class="avatar">C</div><h3>Camila</h3><p class="city">El Monte</p><p class="lang">English · Spanish</p><p class="spec">Jewelry and accessories showcases</p></div>
+    <div class="host"><div class="avatar">J</div><h3>Jia</h3><p class="city">Rowland Heights</p><p class="lang">English · Mandarin</p><p class="spec">Live shopping host, beauty tools</p></div>
+    <div class="host"><div class="avatar">F</div><h3>Fernanda</h3><p class="city">Pasadena</p><p class="lang">English · Spanish</p><p class="spec">Wellness and lifestyle products</p></div>
+    <div class="host"><div class="avatar">S</div><h3>Soo</h3><p class="city">Buena Park</p><p class="lang">English · Korean</p><p class="spec">Skincare storytelling, loyal audience</p></div>
+    <div class="host"><div class="avatar">L</div><h3>Lucia</h3><p class="city">Long Beach</p><p class="lang">English · Spanish</p><p class="spec">Fashion accessories, fast paced chat host</p></div>
+    <div class="host"><div class="avatar">A</div><h3>Anqi</h3><p class="city">West Covina</p><p class="lang">English · Mandarin</p><p class="spec">Unboxing and first impression reviews</p></div>
+    <div class="host"><div class="avatar">M</div><h3>Mariana</h3><p class="city">Ontario</p><p class="lang">English · Spanish</p><p class="spec">Kitchen and home finds live demos</p></div>
+    <div class="host"><div class="avatar">H</div><h3>Hana</h3><p class="city">Torrance</p><p class="lang">English · Korean</p><p class="spec">Makeup tutorials turned live sales</p></div>
+    <div class="host"><div class="avatar">P</div><h3>Paola</h3><p class="city">Downey</p><p class="lang">English · Spanish</p><p class="spec">Plus size fashion, body positive host</p></div>
+    <div class="host"><div class="avatar">X</div><h3>Xinyi</h3><p class="city">San Gabriel</p><p class="lang">English · Mandarin</p><p class="spec">Gold jewelry and gift sets presenter</p></div>
+    <div class="host"><div class="avatar">R</div><h3>Renata</h3><p class="city">Burbank</p><p class="lang">English · Spanish</p><p class="spec">Fragrance and beauty bundles</p></div>
+    <div class="host"><div class="avatar">M</div><h3>Minji</h3><p class="city">Fullerton</p><p class="lang">English · Korean</p><p class="spec">Viral product testing and reviews</p></div>
+    <div class="host"><div class="avatar">A</div><h3>Alejandra</h3><p class="city">Whittier</p><p class="lang">English · Spanish</p><p class="spec">Bilingual host, beauty and hair care</p></div>
+    <div class="host"><div class="avatar">T</div><h3>Tong</h3><p class="city">Alhambra</p><p class="lang">English · Mandarin</p><p class="spec">Detail oriented product explainer</p></div>
+    <div class="host"><div class="avatar">E</div><h3>Esmeralda</h3><p class="city">Baldwin Park</p><p class="lang">English · Spanish</p><p class="spec">Deal hunter format, bundle queen</p></div>
+    <div class="host"><div class="avatar">G</div><h3>Grace</h3><p class="city">Diamond Bar</p><p class="lang">English · Mandarin · Korean</p><p class="spec">Premium goods and gifting specialist</p></div>
+  </div>
+ </div>
+</section>
 <div class="wrap" id="join">
  <div class="cta">
   <h2>Ready to join CochonDore?</h2>
